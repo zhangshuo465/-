@@ -1,0 +1,42 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "melo-player"
+version = "0.1.0"
+description = "A small, open source music player for Android written in Python"
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+authors = [{ name = "Melo contributors" }]
+keywords = ["android", "music-player", "kivy", "python"]
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "Environment :: Handhelds/PDA's",
+    "Intended Audience :: End Users/Desktop",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: Android",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3 :: Only",
+    "Topic :: Multimedia :: Sound/Audio :: Players",
+]
+
+dependencies = []
+
+[project.optional-dependencies]
+desktop = ["kivy>=2.2"]
+
+[project.urls]
+Homepage = "https://github.com/your-name/melo"
+Issues = "https://github.com/your-name/melo/issues"
+
+[tool.setuptools]
+packages = ["melo", "melo.core", "melo.storage", "melo.ui"]
+
+[tool.ruff]
+line-length = 88
+target-version = "py39"
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I", "B", "UP"]
